@@ -5,8 +5,7 @@ description: "Use when assessing security risks in a design, implementation, API
 
 # Security assessment
 
-Work from the engineer's stated intent and the relevant codebase, not OpenSpec
-artifacts. Keep the assessment within the authorised scope and discuss risks
+Work from the engineer's stated intent and the relevant codebase. Keep the assessment within the authorised scope and discuss risks
 and decisions with the engineer.
 
 1. Identify the assets, sensitive data, entry points, actors, privileges, and

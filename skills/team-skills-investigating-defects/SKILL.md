@@ -5,8 +5,7 @@ description: "Use when investigating a bug, unexpected behaviour, regression, er
 
 # Investigating defects
 
-Work from the engineer's description and relevant codebase, not OpenSpec
-artifacts. Do not change code or tests unless the engineer requests it.
+Work from the engineer's description and relevant codebase. Do not change code or tests unless the engineer requests it.
 
 1. Clarify expected and observed behaviour, scope, reproduction steps,
    environment, and impact. Inspect relevant code, tests, and available

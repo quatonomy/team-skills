@@ -5,8 +5,7 @@ applyTo: "**"
 
 # Test-driven development
 
-Use the engineer's stated intent and the relevant codebase as context. Do not
-read or modify OpenSpec artifacts to determine requirements.
+Use the engineer's stated intent and the relevant codebase as context.
 
 ## Red, green, refactor
 

@@ -5,8 +5,7 @@ description: "Use when designing, writing, running, or diagnosing Playwright bro
 
 # Playwright testing
 
-Work from the engineer's stated intent and the relevant codebase, not OpenSpec
-artifacts.
+Work from the engineer's stated intent and the relevant codebase.
 
 1. Identify the user-visible behaviour, risk, and whether a browser test adds
    confidence beyond a smaller test. Agree on meaningful scenarios, including

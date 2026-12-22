@@ -5,8 +5,7 @@ description: "Use when designing, writing, running, or diagnosing Bruno API requ
 
 # Bruno API testing
 
-Work from the engineer's stated intent and the relevant codebase, not OpenSpec
-artifacts.
+Work from the engineer's stated intent and the relevant codebase.
 
 1. Identify the API behaviour and choose valuable success, validation,
    authorisation, and error scenarios for the relevant risk. Discuss when a

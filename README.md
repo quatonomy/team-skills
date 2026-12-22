@@ -122,7 +122,7 @@ It is recommended to point to specific skills for more accurate results.
 #### Example 1
 Use the qa-sign-off skill to conduct full testing on a feature.
 
-````/team-skills-qa-sign-off conduct testing on abc-9864 openspec change````
+````/team-skills-qa-sign-off conduct testing for issue ABC-9864````
 
 #### Example 2
 Use the infra-as-code skill to build an AWS native resource.

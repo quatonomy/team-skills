@@ -6,7 +6,7 @@ description: "Use when discussing, designing, implementing, or refactoring softw
 # Code architecture
 
 The engineer owns architectural decisions. Work from their stated goals and the
-relevant codebase, not OpenSpec artifacts. Apply principles to improve the
+relevant codebase. Apply principles to improve the
 solution, not as rules that force patterns or abstractions.
 
 1. Clarify the behaviour, constraints, and relevant quality attributes. Inspect
